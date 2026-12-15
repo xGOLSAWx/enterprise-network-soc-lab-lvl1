@@ -113,7 +113,7 @@ The Wazuh MITRE ATT&CK module automatically categorized the attack chain under *
 
 ![Wazuh MITRE ATT&CK Dashboard](./screenshots/07-wazuh-mitre-dashboard.png)
 
-https://github.com/xGOLSAWx/enterprise-network-soc-lab-lvl1/blob/main/incidents/INC-001-perimeter-recon-bruteforce/screenshots/08-wazuh-mitre-dashboard.png
+![Screenshot Description](./screenshots/08-wazuh-mitre-dashboard.png)
 ---
 
 
