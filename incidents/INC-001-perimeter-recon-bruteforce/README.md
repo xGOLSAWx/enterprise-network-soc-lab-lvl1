@@ -113,7 +113,9 @@ The Wazuh MITRE ATT&CK module automatically categorized the attack chain under *
 
 ![Wazuh MITRE ATT&CK Dashboard](./screenshots/07-wazuh-mitre-dashboard.png)
 
+https://github.com/xGOLSAWx/enterprise-network-soc-lab-lvl1/blob/main/incidents/INC-001-perimeter-recon-bruteforce/screenshots/08-wazuh-mitre-dashboard.png
 ---
+
 
 ## 6. Containment & Remediation Recommendations
 1. **Decommission Telnet (`23/tcp`) on Network Devices:** Disable cleartext Telnet on `R1` (`transport input ssh` on `line vty 0 4`) and enforce strong cryptographic credentials (`enable secret`).
